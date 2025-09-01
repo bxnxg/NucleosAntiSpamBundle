@@ -1,5 +1,5 @@
 {
-    "name": "nucleos/antispam-bundle",
+    "name": "bxnxg/antispam-bundle",
     "type": "symfony-bundle",
     "description": "This bundle provides some basic features to reduce spam in symfony forms.",
     "keywords": [

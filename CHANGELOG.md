@@ -21,7 +21,7 @@
   and
 
   ```
-  $ composer require nucleos/antiSpam-bundle
+  $ composer require bxnxg/antispam-bundle
   ```
 
   to update.

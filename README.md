@@ -1,12 +1,12 @@
 NucleosAntiSpamBundle
 =====================
-[![Latest Stable Version](https://poser.pugx.org/nucleos/antispam-bundle/v/stable)](https://packagist.org/packages/nucleos/antispam-bundle)
-[![Latest Unstable Version](https://poser.pugx.org/nucleos/antispam-bundle/v/unstable)](https://packagist.org/packages/nucleos/antispam-bundle)
-[![License](https://poser.pugx.org/nucleos/antispam-bundle/license)](LICENSE.md)
+[![Latest Stable Version](https://poser.pugx.org/bxnxg/antispam-bundle/v/stable)](https://packagist.org/packages/bxnxg/antispam-bundle)
+[![Latest Unstable Version](https://poser.pugx.org/bxnxg/antispam-bundle/v/unstable)](https://packagist.org/packages/bxnxg/antispam-bundle)
+[![License](https://poser.pugx.org/bxnxg/antispam-bundle/license)](LICENSE.md)
 
-[![Total Downloads](https://poser.pugx.org/nucleos/antispam-bundle/downloads)](https://packagist.org/packages/nucleos/antispam-bundle)
-[![Monthly Downloads](https://poser.pugx.org/nucleos/antispam-bundle/d/monthly)](https://packagist.org/packages/nucleos/antispam-bundle)
-[![Daily Downloads](https://poser.pugx.org/nucleos/antispam-bundle/d/daily)](https://packagist.org/packages/nucleos/antispam-bundle)
+[![Total Downloads](https://poser.pugx.org/bxnxg/antispam-bundle/downloads)](https://packagist.org/packages/bxnxg/antispam-bundle)
+[![Monthly Downloads](https://poser.pugx.org/bxnxg/antispam-bundle/d/monthly)](https://packagist.org/packages/bxnxg/antispam-bundle)
+[![Daily Downloads](https://poser.pugx.org/bxnxg/antispam-bundle/d/daily)](https://packagist.org/packages/bxnxg/antispam-bundle)
 
 [![Continuous Integration](https://github.com/bxnxg/NucleosAntiSpamBundle/workflows/Continuous%20Integration/badge.svg)](https://github.com/bxnxg/NucleosAntiSpamBundle/actions)
 [![Code Coverage](https://codecov.io/gh/bxnxg/NucleosAntiSpamBundle/branch/main/graph/badge.svg)](https://codecov.io/gh/bxnxg/NucleosAntiSpamBundle)
